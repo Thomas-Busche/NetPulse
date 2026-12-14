@@ -4,6 +4,8 @@
 
 *Ein Projekt von [**BuscheHome**](https://www.buschehome.de).*
 
+> **Anleitung auf Deutsch:** [NetPulse installieren, Schritt für Schritt](https://www.buschehome.de/netpulse-installieren-anleitung/) auf buschehome.de
+
 NetPulse findet automatisch alle Geräte in deinen Netzen und prüft sie laufend auf Erreichbarkeit.
 Die Ergebnisse zeigt ein konfigurierbares Web-Dashboard. Auf den Zielgeräten muss **nichts
 installiert** werden. Alles läuft in Docker, z. B. auf einem NAS oder Raspberry Pi.
